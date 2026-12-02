@@ -157,3 +157,7 @@ if (UNIX)
 endif(UNIX)
 
 target_link_libraries(libfive ${LIBS})
+
+if(MSVC)
+    target_compile_definitions(libfive PUBLIC _USE_MATH_DEFINES _SCL_SECURE_NO_WARNINGS)
+endif(MSVC)
